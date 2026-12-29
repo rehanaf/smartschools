@@ -1,0 +1,19 @@
+/*
+ * Tampilan inti portal (desain PresensiKu).
+ * Hasil build disimpan di public/assets/portal-app.css. Bangun ulang setelah mengubah kelas Tailwind:
+ * npx @tailwindcss/cli -i resources/css/portal.css -o public/assets/portal-app.css --minify
+ */
+@import "tailwindcss" source(none);
+@source "../views/portal";
+@source "../views/components/portal";
+
+@theme {
+    --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+    button:not(:disabled),
+    select {
+        cursor: pointer;
+    }
+}
